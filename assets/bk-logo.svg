@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="320 65 568 565" role="img" aria-labelledby="title">
+  <title id="title">Bách Khoa TP.HCM</title>
+  <g stroke="#fff" stroke-width="14" stroke-linejoin="round">
+    <polygon points="604,80 604,236 475,310 475,162" fill="#092f9b"/>
+    <polygon points="604,80 731,162 731,310 604,236" fill="#1689d8"/>
+    <polygon points="475,310 475,458 347,532 347,384" fill="#1689d8"/>
+    <polygon points="731,310 860,384 860,532 731,458" fill="#092f9b"/>
+    <polygon points="475,458 604,532 475,606 347,532" fill="#092f9b"/>
+    <polygon points="731,458 860,532 731,606 604,532" fill="#1689d8"/>
+    <polygon points="604,236 731,310 731,458 604,532 475,458 475,310" fill="#fff"/>
+  </g>
+  <text x="604" y="405" text-anchor="middle" fill="#092f9b"
+        font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="700">BK</text>
+  <text x="604" y="456" text-anchor="middle" fill="#1689d8"
+        font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">TP.HCM</text>
+</svg>
