@@ -5,11 +5,11 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /workspace
 
-COPY webapp/requirements.txt /workspace/webapp/requirements.txt
+COPY requirements.txt /workspace/requirements.txt
 RUN python -m pip install --no-cache-dir -r /workspace/webapp/requirements.txt
 
-COPY webapp/app.py /workspace/webapp/app.py
-COPY webapp/assets /workspace/webapp/assets
+COPY app.py /workspace/webapp/app.py
+COPY assets /workspace/webapp/assets
 COPY zheng_hinh5c.csv /workspace/zheng_hinh5c.csv
 
 EXPOSE 8080
