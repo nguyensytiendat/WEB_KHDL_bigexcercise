@@ -5,7 +5,7 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /workspace
 
-COPY requirements.txt /workspace/requirements.txt
+COPY requirements.txt /workspace/webapp/requirements.txt
 RUN python -m pip install --no-cache-dir -r /workspace/webapp/requirements.txt
 
 COPY app.py /workspace/webapp/app.py
